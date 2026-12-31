@@ -1,0 +1,10 @@
+# Videos und gerenderte Clips (groß, urheberrechtlich geschützt)
+*.mp4
+*.m4a
+*.webm
+*.mkv
+*.mov
+# Signierte Download-Links (laufen ab, an IP gebunden)
+video_src/urls.txt
+__pycache__/
+.env
